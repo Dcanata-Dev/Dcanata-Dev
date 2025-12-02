@@ -1,16 +1,28 @@
-## Hi there 👋
+## Hi there I;m Daniel 👋
 
 <!--
-**Dcanata-Dev/Dcanata-Dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Front-End Developer | QA Tester | Data Analysis Enthusiast**
+Love learning tech and building projects that solve problems.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##Skills & Tools##
+- **Languages & Frameworks:** HTML, CSS, JavaScript, React (in progress)
+- **QA & Testing:** Manual testing, functional testing, test documentation
+- **Data:** Python, Jupyter, basic data analysis
+- **Other Tools:** Git, GitHub, VS Code, Anaconda, Live Server
+
+---
+
+##Featured Pojects##
+- **[CoffeeCo]
+- **[Analysis Projects]
+- **[QA Practice Projects]
+
+##Connect with ME##
+- LinkedIn: [Linkedin.com/in/daniel-canata
+
+---
+
+>"Learning is a lifelong journey - I'm here to build, test, and explore!"
+
