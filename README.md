@@ -1,23 +1,39 @@
 ## Hi there I'm Daniel 👋
 
 <!--
-**Front-End Developer | QA Tester | Data Analysis Enthusiast**
-Love learning tech and building projects that solve problems.
+** QA Tester | Frontend Developer | Data Analysis Enthusiast**
+Love learning tech and solving problems.
 
 ---
 
-##Skills & Tools##
-- **Languages & Frameworks:** HTML, CSS, JavaScript, React (in progress)
-- **QA & Testing:** Manual testing, functional testing, test documentation
-- **Data:** Python, Jupyter, basic data analysis
-- **Other Tools:** Git, GitHub, VS Code, Anaconda, Live Server
+##Skills & Tools
+
+### QA Testing
+- Manual Testing
+- Test Case Design
+- Test Execution
+- Bug Reporting
+- Jira
+- Test Documentation
+
+### Languages & Frameworks
+- HTML
+- CSS 
+- JavaScript
+- Python
+
+### Data
+- Python
+- Jupyter Notebook
+- Data Analysis
 
 ---
 
 ##Featured Pojects##
+- **[QA-Portfolio]
 - **[CoffeeCo]
-- **[Analysis Projects]
-- **[QA Practice Projects]
+- **[Data-Analysis-Learning]
+
 
 ##Connect with ME##
 - LinkedIn: [Linkedin.com/in/daniel-canata
